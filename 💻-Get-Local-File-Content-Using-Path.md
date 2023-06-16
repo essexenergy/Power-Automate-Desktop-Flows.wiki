@@ -7,7 +7,12 @@ This operation gets the content of a file using the path.
 **Status Code *(Integer)*:** Indicates the status of the flow on termination
 
 0: Success
+
 -1: Failure
+
+**File Content *(JSON)*:** Stringified JSON object that represents file content. This object has the following properties:
+- $content-type (string) - mime type
+- $content (string) - File content formatted as base 64 string
 
 ## Sample
 
@@ -24,3 +29,4 @@ This operation gets the content of a file using the path.
 ```
 **Status Code** `0`
 ## Dependencies
+*No dependencies*
