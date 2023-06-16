@@ -9,7 +9,7 @@ Overwrites the file if one already exists at the provided location.
 ## Outputs
 **Status Code *(int)*:** Indicates the status of the flow on termination
 
- 0:Success
+ 0: Success
 
 -1: could not save file
 
