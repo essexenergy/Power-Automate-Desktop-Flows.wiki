@@ -39,6 +39,10 @@ Returns the contents of a ZIP file which contains the content of files passed by
 ### Outputs
 **ZIP Content**
 ```
+{
+"$content-type": "application/zip",
+"$content": "UEsDBBQAAAgAANBl0FYAAAAAAAAAAAAAAAAFACQAVGVtcC8KACAAAAAAAAEAGACRidQacqDZAY0FxDpyoNkB+GHWxTCS2QFQSwECLQAUAAAIAADQZdBWAAAAAAAAAAAAAAAABQAkAAAAAAAAABAAAAAAAAAAVGVtcC8KACAAAAAAAAEAGACRidQacqDZAY0FxDpyoNkB+GHWxTCS2QFQSwUGAAAAAAEAAQBXAAAARwAAAAAA"
+}
 ```
 
 **Status Code** `0`
