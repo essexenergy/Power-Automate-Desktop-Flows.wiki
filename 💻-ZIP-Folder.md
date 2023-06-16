@@ -26,6 +26,7 @@ Returns the contents of a ZIP file which contains the content of files passed by
 
 ### Inputs
 
+**Files**
 ```
 [
   {
@@ -36,6 +37,11 @@ Returns the contents of a ZIP file which contains the content of files passed by
 ```
 
 ### Outputs
+**ZIP Content**
+```
+```
+
+**Status Code** `0`
 
 ## Dependencies
 💻 Create Local File
