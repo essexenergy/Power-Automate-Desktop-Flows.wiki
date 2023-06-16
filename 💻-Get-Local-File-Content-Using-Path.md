@@ -17,7 +17,7 @@ This operation gets the content of a file using the path.
 ## Sample
 
 ### Inputs
-**File Path** `C:\Users\arianaavdoulos\OneDrive - Essex Powerlines Corporation\Desktop\icons\sharepoint.ico`
+**File Path** `C:\Users\arianaavdoulos\OneDrive\Desktop\icons\sharepoint.ico`
 
 ### Outputs
 **File Content**
