@@ -30,3 +30,7 @@ This operation gets the content of a file using the path.
 **Status Code** `0`
 ## Dependencies
 *No dependencies*
+
+## Photos
+
+![Copy Local File Content Using Path](https://github.com/essexenergy/Power-Automate-Desktop-Flows/blob/main/Flows/%F0%9F%92%BB%20Get%20Local%20File%20Content%20Using%20Path/%F0%9F%92%BB%20Get%20Local%20File%20Content%20Using%20Path.png)
