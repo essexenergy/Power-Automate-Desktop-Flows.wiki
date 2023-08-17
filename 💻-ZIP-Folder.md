@@ -51,3 +51,7 @@ Returns the contents of a ZIP file which contains the content of files passed by
 💻 Create Local File
 
 💻 Get Local File Content Using Path
+
+## Photo
+
+![ZIP Folder](https://github.com/essexenergy/Power-Automate-Desktop-Flows/blob/main/Flows/%F0%9F%92%BB%20ZIP%20Folder/%F0%9F%92%BB%20ZIP%20Folder.png)
