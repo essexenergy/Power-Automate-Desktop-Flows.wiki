@@ -25,6 +25,7 @@ You can only import one flow at a time. The definition of each flow is in the [F
 1. Open the text file in [Flows](https://github.com/essexenergy/Power-Automate-Desktop-Flows/tree/main/Flows)
 1. Copy the text contents
 1. Right click `Main` in `Power Automate Desktop` and select `Paste`
+1. Add Input/output variables. When you copy and paste a desktop flow, the input/output variables are not imported. Each flow has inputs/outputs listed on the wiki page for the flow. There is also an image in each flow folder that shows the inputs/outputs. 
 
 
 **If there are any subflows:**
