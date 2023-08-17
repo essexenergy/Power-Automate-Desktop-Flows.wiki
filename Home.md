@@ -22,16 +22,28 @@ You can only import one flow at a time. The definition of each flow is in the [F
 1. Check if there are any dependencies for the flow. If there are dependencies, you must import those flows first
 1. Open `Power Automate Desktop`
 1. Create a new flow with the same name as the flow you wish to import
+
+![Create Flow](https://github.com/essexenergy/Power-Automate-Desktop-Flows/blob/main/WikiPhotos/CreateFlow.png)
+
 1. Open the text file in [Flows](https://github.com/essexenergy/Power-Automate-Desktop-Flows/tree/main/Flows)
 1. Copy the text contents
+
+![Copy Data](https://github.com/essexenergy/Power-Automate-Desktop-Flows/blob/main/WikiPhotos/CopyData.png)
+
 1. Right click `Main` in `Power Automate Desktop` and select `Paste`
 1. Add Input/output variables. When you copy and paste a desktop flow, the input/output variables are not imported. Each flow has inputs/outputs listed on the wiki page for the flow. There is also an image in each flow folder that shows the inputs/outputs. 
 
+![paste Data](https://github.com/essexenergy/Power-Automate-Desktop-Flows/blob/main/WikiPhotos/pasteData.png)
 
 **If there are any subflows:**
 If there are subflows this would be apparent by a `subflows` folder. Do the following for each subflow
 1. Create a subflow with the same name
+
+![create Subflow](https://github.com/essexenergy/Power-Automate-Desktop-Flows/blob/main/WikiPhotos/createSubflow.png)
+
 1. Open the subflow text file
 1. Copy the contents of the subflow text file
 1. Paste the contents of the text file into the flow creation pane (right-click the subflow name and pick Paste)
+
+
 
