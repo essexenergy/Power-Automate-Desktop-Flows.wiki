@@ -42,3 +42,7 @@ This operation finds files within a folder using search or name pattern match.
 ## Dependancies
 
 *No dependencies*
+
+## Photos
+
+![Find local files in folder by path](https://github.com/essexenergy/Power-Automate-Desktop-Flows/blob/main/Flows/%F0%9F%92%BB%20Find%20local%20files%20in%20folder%20by%20path/%F0%9F%92%BB%20Find%20local%20files%20in%20folder%20by%20path.png)
