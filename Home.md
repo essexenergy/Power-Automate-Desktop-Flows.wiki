@@ -14,6 +14,6 @@ The purpose of this solution is to provide automation tools for a local machine
 
 
 ## Requirements
-- Power Automate Premium
+- Power Automate Premium (if used in the cloud)
 
 ## Getting Started
