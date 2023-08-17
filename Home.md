@@ -1,7 +1,7 @@
 # 💻 Desktop Flows
 
 ## Overview
-The purpose of this solution is to provide automation tools for the Desktop
+The purpose of this solution is to provide automation tools for a local machine
 
 ### Flows
 - [💻 Create Local File](https://github.com/essexenergy/Power-Automate-Desktop-Flows/wiki/%F0%9F%92%BB-Create-Local-File)
