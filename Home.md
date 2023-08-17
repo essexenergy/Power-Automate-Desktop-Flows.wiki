@@ -24,7 +24,7 @@ You can only import one flow at a time. The definition of each flow is in the [F
 1. Create a new flow with the same name as the flow you wish to import
 1. Open the text file in [Flows](https://github.com/essexenergy/Power-Automate-Desktop-Flows/tree/main/Flows)
 1. Copy the text contents
-1. Paste into the `Power Automate Desktop` creation pane
+1. Right click `Main` in `Power Automate Desktop` and select `Paste`
 
 
 **If there are any subflows:**
