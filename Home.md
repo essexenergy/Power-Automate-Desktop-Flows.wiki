@@ -32,5 +32,5 @@ If there are subflows this would be apparent by a `subflows` folder. Do the foll
 1. Create a subflow with the same name
 1. Open the subflow text file
 1. Copy the contents of the subflow text file
-1. Paste the contents of the text file into the flow creation pane
+1. Paste the contents of the text file into the flow creation pane (right-click the subflow name and pick Paste)
 
