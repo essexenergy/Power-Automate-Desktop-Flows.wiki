@@ -28,3 +28,7 @@ AAABAAEAKCgAAAEAIABoGgAAFgAAACgAAAAoAAAAUAAAAAEAIAAAAAAAABkAAAAAAAAAAAAAAAAAAAAA
 
 ## Dependencies
 *No dependencies*
+
+## Photos
+
+![Create Local File](https://github.com/essexenergy/Power-Automate-Desktop-Flows/blob/main/Flows/%F0%9F%92%BB%20Create%20Local%20File/%F0%9F%92%BB%20Create%20Local%20File.png)
